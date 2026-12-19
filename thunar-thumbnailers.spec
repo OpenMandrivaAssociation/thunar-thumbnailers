@@ -5,7 +5,7 @@
 Summary:	A thumbnail plugin for the Thunar File Manager
 Name:		thunar-thumbnailers
 Version:	0.4.1
-Release:	11
+Release:	12
 License:	GPLv2+
 Group:		Graphical desktop/Xfce
 URL:		https://goodies.xfce.org/projects/thunar-plugins/thunar-thumbnailers
